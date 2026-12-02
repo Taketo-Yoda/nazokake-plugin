@@ -1,0 +1,14 @@
+{
+  "name": "nazokake-marketplace",
+  "description": "なぞかけスキルのマーケットプレース",
+  "owner": {
+    "name": "Taketo-Yoda"
+  },
+  "plugins": [
+    {
+      "name": "nazokake",
+      "source": "./",
+      "description": "コードの話題をなぞかけにする日本語言葉遊びスキル"
+    }
+  ]
+}

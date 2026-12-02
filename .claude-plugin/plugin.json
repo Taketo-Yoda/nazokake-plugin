@@ -1,0 +1,12 @@
+{
+  "name": "nazokake",
+  "displayName": "なぞかけスキル",
+  "version": "1.0.0",
+  "description": "コードの話題をなぞかけにする日本語言葉遊びスキル",
+  "author": {
+    "name": "Taketo-Yoda"
+  },
+  "repository": "https://github.com/Taketo-Yoda/nazokake-plugin",
+  "license": "MIT",
+  "keywords": ["japanese", "wordplay", "fun", "nazokake"]
+}
